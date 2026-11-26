@@ -29,3 +29,28 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const formularios =
+        document.querySelectorAll(".form-remover");
+
+    formularios.forEach(function (formulario) {
+
+        formulario.addEventListener("submit", function (evento) {
+
+            const confirmar = confirm(
+                "Deseja remover este perfume do carrinho?"
+            );
+
+            if (!confirmar) {
+
+                evento.preventDefault();
+
+            }
+
+        });
+
+    });
+
+});

@@ -315,3 +315,71 @@ body {
 .caixa-formulario {
     box-shadow: 0 5px 20px rgba(97, 44, 59, 0.08);
 }
+
+/* Carrinho de compras */
+
+.foto-carrinho {
+    width: 80px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.tabela-carrinho th {
+    background-color: var(--rosa-claro);
+    color: var(--vinho);
+    padding: 15px;
+}
+
+.tabela-carrinho td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.form-quantidade {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-quantidade input {
+    width: 75px;
+    padding: 7px;
+}
+
+.subtotal {
+    color: var(--vinho);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.resumo-carrinho {
+    background-color: var(--creme);
+    border: 1px solid var(--rosa-claro);
+    border-radius: 10px;
+    padding: 25px;
+    text-align: right;
+    margin-top: 25px;
+}
+
+.resumo-carrinho h4 {
+    color: var(--vinho);
+    font-family: Georgia, serif;
+}
+
+.total-carrinho {
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--vinho);
+}
+
+@media (max-width: 576px) {
+
+    .foto-carrinho {
+        width: 55px;
+        height: 75px;
+    }
+
+    .resumo-carrinho {
+        text-align: center;
+    }
+}
