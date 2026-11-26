@@ -54,3 +54,47 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const pagamentos =
+        document.querySelectorAll('input[name="pagamento"]');
+
+    const aviso =
+        document.getElementById("avisoPagamento");
+
+    pagamentos.forEach(function (opcao) {
+
+        opcao.addEventListener("change", function () {
+
+            if (aviso) {
+
+                aviso.textContent =
+                    "Pagamento simulado por " +
+                    opcao.value +
+                    ". Nenhuma cobrança real será realizada.";
+
+            }
+
+        });
+
+    });
+
+    const formulario =
+        document.getElementById("formPagamento");
+
+    if (formulario) {
+
+        formulario.addEventListener("submit", function (evento) {
+
+            if (!confirm("Deseja confirmar seu pedido?")) {
+
+                evento.preventDefault();
+
+            }
+
+        });
+
+    }
+
+});

@@ -383,3 +383,75 @@ body {
         text-align: center;
     }
 }
+
+/* Finalização da compra */
+
+.checkout {
+    max-width: 850px;
+    margin: auto;
+}
+
+.titulo-checkout {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: var(--vinho);
+    margin-bottom: 20px;
+}
+
+.item-checkout {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--rosa-claro);
+}
+
+.opcao-pagamento {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid var(--rosa-claro);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    color: var(--vinho);
+}
+
+.opcao-pagamento:hover {
+    background-color: var(--creme);
+    border-color: var(--rose);
+}
+
+.opcao-pagamento input {
+    accent-color: var(--vinho);
+}
+
+.aviso-pagamento {
+    background-color: var(--creme);
+    color: var(--vinho);
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* Confirmação do pedido */
+
+.pedido-sucesso {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    padding: 50px 25px;
+}
+
+.simbolo-sucesso {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background-color: var(--rosa-claro);
+    color: var(--vinho);
+    font-size: 42px;
+    line-height: 75px;
+    margin: 0 auto 25px;
+}
