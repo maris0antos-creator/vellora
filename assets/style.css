@@ -520,3 +520,29 @@ body {
     font-size: 14px;
     color: var(--texto);
 }
+
+/* Saudação do usuário */
+
+.cabecalho {
+    position: relative;
+}
+
+.saudacao-usuario {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 13px;
+    color: var(--rosa-claro);
+    font-weight: 400;
+}
+
+@media (max-width: 576px) {
+
+    .saudacao-usuario {
+        position: static;
+        text-align: right;
+        margin-bottom: 12px;
+        font-size: 12px;
+    }
+
+}

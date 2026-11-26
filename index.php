@@ -53,6 +53,13 @@ $produtos = $consulta->fetchAll();
 <body>
 
 <header class="cabecalho">
+    <?php if (isset($_SESSION['usuario_id'])): ?>
+
+    <div class="saudacao-usuario">
+        Olá, <?= htmlspecialchars($_SESSION['usuario_nome']) ?>
+    </div>
+
+<?php endif; ?>
 
     <a href="index.php" class="marca">
         VELLORA
@@ -65,9 +72,7 @@ $produtos = $consulta->fetchAll();
 
         <?php if (isset($_SESSION['usuario_id'])): ?>
 
-            <span>
-                Olá, <?= htmlspecialchars($_SESSION['usuario_nome']) ?>
-            </span>
+            
 
             <?php if ($_SESSION['usuario_tipo'] === 'admin'): ?>
                 <a href="admin/index.php">Administração</a>

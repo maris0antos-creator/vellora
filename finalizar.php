@@ -225,6 +225,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body>
 
 <header class="cabecalho">
+    <?php if (isset($_SESSION['usuario_id'])): ?>
+
+    <div class="saudacao-usuario">
+        Olá, <?= htmlspecialchars($_SESSION['usuario_nome']) ?>
+    </div>
+
+<?php endif; ?>
 
     <a href="index.php" class="marca">VELLORA</a>
 
@@ -234,9 +241,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <a href="index.php">Início</a>
 
-        <span>
-            Olá, <?= htmlspecialchars($_SESSION['usuario_nome']) ?>
-        </span>
+        
 
         <a href="carrinho.php">Carrinho</a>
 
