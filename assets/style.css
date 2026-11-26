@@ -1,0 +1,238 @@
+
+:root {
+    --vinho: #612C3B;
+    --rose: #B77B85;
+    --rosa-claro: #EAD4D7;
+    --creme: #F9F3EE;
+    --branco: #FFFFFF;
+    --texto: #49383D;
+}
+
+body {
+    background-color: var(--creme);
+    color: var(--texto);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Cabeçalho */
+
+.cabecalho {
+    background-color: var(--vinho);
+    text-align: center;
+    padding: 25px 15px;
+    color: var(--branco);
+}
+
+.marca {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    letter-spacing: 9px;
+    color: var(--branco);
+    text-decoration: none;
+}
+
+.marca:hover {
+    color: var(--rosa-claro);
+}
+
+.submarca {
+    font-size: 11px;
+    letter-spacing: 6px;
+    color: var(--rosa-claro);
+    margin-bottom: 20px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.menu a,
+.menu span {
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu a:hover {
+    color: var(--rosa-claro);
+}
+
+/* Banner */
+
+.banner {
+    background: linear-gradient(
+        120deg,
+        #EAD4D7,
+        #F9F3EE,
+        #EAD4D7
+    );
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.banner h1 {
+    font-family: Georgia, serif;
+    color: var(--vinho);
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    color: var(--vinho);
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Pesquisa e formulários */
+
+.form-control,
+.form-select {
+    border: 1px solid var(--rosa-claro);
+    border-radius: 7px;
+    padding: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--rose);
+    box-shadow: 0 0 0 3px rgba(183, 123, 133, 0.15);
+}
+
+/* Botões */
+
+.btn-vellora {
+    background-color: var(--vinho);
+    color: var(--branco);
+    border: none;
+    border-radius: 7px;
+    padding: 12px 20px;
+}
+
+.btn-vellora:hover {
+    background-color: #793E4D;
+    color: var(--branco);
+}
+
+/* Títulos */
+
+.titulo-secao {
+    text-align: center;
+    font-family: Georgia, serif;
+    color: var(--vinho);
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+/* Produtos */
+
+.produto-card {
+    border: 1px solid var(--rosa-claro);
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: var(--branco);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.produto-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(97, 44, 59, 0.12);
+}
+
+.produto-imagem {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    padding: 20px;
+    background-color: var(--branco);
+}
+
+.categoria-produto {
+    color: #793E4D;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.nome-produto {
+    color: var(--vinho);
+    font-size: 17px;
+    line-height: 1.4;
+    min-height: 48px;
+}
+
+.preco {
+    color: var(--vinho);
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.estoque {
+    color: #76666B;
+    font-size: 12px;
+}
+
+/* Caixas e tabelas das próximas páginas */
+
+.caixa-formulario {
+    background-color: var(--branco);
+    border: 1px solid var(--rosa-claro);
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+.caixa-conteudo {
+    background-color: var(--branco);
+    border: 1px solid var(--rosa-claro);
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.table {
+    background-color: var(--branco);
+    vertical-align: middle;
+}
+
+/* Rodapé */
+
+.rodape {
+    background-color: var(--vinho);
+    color: var(--branco);
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+.rodape p {
+    font-size: 13px;
+    margin: 5px;
+}
+
+/* Celulares */
+
+@media (max-width: 576px) {
+
+    .marca {
+        font-size: 30px;
+        letter-spacing: 6px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .banner h1 {
+        font-size: 28px;
+    }
+
+    .banner {
+        padding: 40px 15px;
+    }
+}
