@@ -455,3 +455,68 @@ body {
     line-height: 75px;
     margin: 0 auto 25px;
 }
+
+/* Painel administrativo */
+
+.card-admin {
+    background-color: var(--branco);
+    border: 1px solid var(--rosa-claro);
+    border-top: 4px solid var(--rose);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    height: 100%;
+}
+
+.card-admin h5 {
+    color: var(--texto);
+    font-size: 16px;
+}
+
+.card-admin p {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: bold;
+    color: var(--vinho);
+    margin: 15px 0 0;
+}
+
+.foto-admin {
+    width: 55px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.tabela-admin th {
+    background-color: var(--rosa-claro);
+    color: var(--vinho);
+    padding: 14px;
+    white-space: nowrap;
+}
+
+.tabela-admin td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.pedido-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-bottom: 1px solid var(--rosa-claro);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.pedido-cabecalho h3 {
+    font-family: Georgia, serif;
+    color: var(--vinho);
+    margin: 0;
+}
+
+.pedido-cabecalho span {
+    font-size: 14px;
+    color: var(--texto);
+}

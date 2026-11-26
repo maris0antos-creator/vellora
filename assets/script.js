@@ -98,3 +98,24 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const formularios =
+        document.querySelectorAll(".form-excluir");
+
+    formularios.forEach(function (formulario) {
+
+        formulario.addEventListener("submit", function (evento) {
+
+            if (!confirm("Deseja realmente excluir este perfume?")) {
+
+                evento.preventDefault();
+
+            }
+
+        });
+
+    });
+
+});
