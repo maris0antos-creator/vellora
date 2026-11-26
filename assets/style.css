@@ -293,3 +293,25 @@ body {
         font-size: 26px;
     }
 }
+
+/* Cadastro e login */
+
+.link-vellora {
+    color: var(--vinho);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link-vellora:hover {
+    color: var(--rose);
+    text-decoration: underline;
+}
+
+.form-label {
+    color: var(--vinho);
+    font-weight: 500;
+}
+
+.caixa-formulario {
+    box-shadow: 0 5px 20px rgba(97, 44, 59, 0.08);
+}
